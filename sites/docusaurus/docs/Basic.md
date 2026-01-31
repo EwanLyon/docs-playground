@@ -1,5 +1,17 @@
 # Basic Markdown Formatting
 
+# Header 1
+
+## Header 2
+
+### Header 3
+
+#### Header 4
+
+##### Header 5
+
+###### Header 6
+
 This page tests the basic markdown formatting features of each documentation generator.
 
 This is a paragraph with **bold text**, *italic text*, and ***bold italic text***.
@@ -32,30 +44,18 @@ function example() {
 - Nested unordered item
   - Nested unordered item level 2
 
+> This is a blockquote.
+>
+> This is the second line of the blockquote.
+
 Horizontal Rule
 
 ---
 
 Post Horizontal Rule
 
-> This is a blockquote.
->
-> This is the second line of the blockquote.
-
-# Header 1
-
-## Header 2
-
-### Header 3
-pnpm
-#### Header 4
-
-##### Header 5
-
-###### Header 6
-
-| Header 1    |   Header 2  |    Header 3 |
-|-------------|:-----------:|------------:|
-| Row 1 Col 1 | Row 1 Col 2 | Row 3 Col 3 |
-| Row 2 Col 1 | Row 2 Col 2 | Row 2 Col 3 |
-| Row 3 Col 1 | Row 3 Col 2 | Row 3 Col 3 |
+| Header 1     |    Header 2    |      Header 3 |
+|--------------|:--------------:|--------------:|
+| Left Aligned | Centre Aligned | Right Aligned |
+| 1            |       2        |             3 |
+|              |                |               |

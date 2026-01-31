@@ -11,3 +11,8 @@ node_modules
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Copied base files
+/sites/**/base-media/*
+/sites/**/basic.md
+/sites/**/media.md

@@ -1,0 +1,11 @@
+{
+	"scripts": {
+		"sync-base": "zx ./scripts/sync-base.mjs",
+		"dev:docusaurus": "pnpm --filter docusaurus run start",
+		"dev:vitepress": "pnpm --filter vitepress run dev",
+		"postinstall": "npm run sync-base"
+	},
+	"devDependencies": {
+		"zx": "^8.8.5"
+	}
+}
