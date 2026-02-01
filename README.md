@@ -2,6 +2,24 @@
 
 This is a site to help me compare the differences between various documentation generators.
 
+## Setup
+
+1. Clone this repository.
+2. Run `pnpm install` to install dependencies.
+3. To develop a specific site run:
+
+- `pnpm run dev:<site>` (e.g. `pnpm run dev:docusaurus`)
+
+### Special Setup
+
+#### MKDocs
+
+1. Make sure you have Python installed.
+2. `pip install mkdocs`
+3. In the mkdocs site folder, run `mkdocs serve` to start the development server.
+
+## Generators Tested
+
 Requirements:
 
 - Self-hostable
@@ -9,8 +27,6 @@ Requirements:
 - Active development and community
 - Uses Markdown as the primary content format
 - Simple to set up and use (a few commands or a single install executable)
-
-## Generators Tested
 
 ### JS Based
 

@@ -18,7 +18,7 @@ This is a paragraph with **bold text**, *italic text*, and ***bold italic text**
 
 This is a [link](https://example.com/).
 
-Link to another page within the docs: [Images](./Images.md)
+Link to another page within the docs: [Images](./media.md)
 
 `Code span`
 

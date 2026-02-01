@@ -1,0 +1,5 @@
+site_name: Docs Playground
+repo_url: https://github.com/EwanLyon/docs-playground
+site_url: https://EwanLyon.github.io/docs-playground/mkdocs-material/
+theme:
+  name: material

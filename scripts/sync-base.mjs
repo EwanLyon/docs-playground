@@ -12,6 +12,8 @@ const targets = [
 	"sites/vitepress/docs",
 	"sites/starlight/src/content/docs",
 	"sites/docsify/docs",
+	"sites/mkdocs/docs",
+	"sites/mkdocs-material/docs",
 ];
 
 const specialContent = [
