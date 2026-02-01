@@ -15,6 +15,7 @@ const targets = [
 	"sites/mkdocs/docs",
 	"sites/mkdocs-material/docs",
 	"sites/zensical/docs",
+	"sites/jekyll/docs",
 ];
 
 const specialContent = [
@@ -24,6 +25,14 @@ const specialContent = [
 	},
 	{
 		path: "sites/starlight/src/content/docs/media.md",
+		prepend: `---\ntitle: Media\n---\n\n`,
+	},
+	{
+		path: "sites/jekyll/docs/basic.md",
+		prepend: `---\ntitle: Basic Markdown Formatting\n---\n\n`,
+	},
+	{
+		path: "sites/jekyll/docs/media.md",
 		prepend: `---\ntitle: Media\n---\n\n`,
 	},
 ];

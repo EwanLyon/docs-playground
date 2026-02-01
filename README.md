@@ -43,7 +43,6 @@ Requirements:
 - [MkDocs](https://www.mkdocs.org/)
   - [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 - [Zensical](https://zensical.org/)
-- [Sphinx](https://www.sphinx-doc.org/)
 
 ### Ruby Based
 
@@ -59,6 +58,9 @@ Requirements:
   - Not self-hostable.
 - [Read the Docs](https://readthedocs.org/)
   - Not self-hostable and not free for private repos.
+- [Sphinx](https://www.sphinx-doc.org/)
+  - Doesn't use Markdown as primary content format.
+    - reStructuredText is close but not widely used enough. (I have been writing docs in Markdown for years now and this is the first time I've ever heard of RST.)
 - [Mintlify](https://mintlify.com/)
   - Not self-hostable and not free for teams.
 - [Fern](https://www.mintlify.com/)
