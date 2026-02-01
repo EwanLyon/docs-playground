@@ -11,7 +11,6 @@ All documentation generators must be FOSS and self-hostable to be included here.
 - [Docusaurus](https://docusaurus.io/)
 - [Starlight](https://starlight.astro.build/)
 - [VitePress](https://vitepress.vuejs.org/)
-- [VuePress](https://vuepress.vuejs.org/)
 - [Docsify](https://docsify.js.org/)
 
 ### Python Based
@@ -34,6 +33,11 @@ All documentation generators must be FOSS and self-hostable to be included here.
 - [Read the Docs](https://readthedocs.org/)
   - Not self-hostable and not free for private repos.
 
+### Not using
+
+- [VuePress](https://vuepress.vuejs.org/)
+  - [VitePress is the successor to VuePress](https://vitepress.dev/guide/what-is-vitepress#what-about-vuepress), so no need to test both.
+
 ## Testing Criteria
 
 All docs will have the same content and then will have pages for their relevant features.
@@ -53,3 +57,7 @@ All docs will have the same content and then will have pages for their relevant 
 
 - Custom Markdown Extensions
   - e.g. Mermaid, Admonitions, Tabs, etc.
+
+## References
+
+- [Diataxis documentation guide](https://diataxis.fr/)

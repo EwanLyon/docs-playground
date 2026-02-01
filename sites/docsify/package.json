@@ -1,0 +1,17 @@
+{
+  "name": "docsify",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "docsify serve docs",
+    "init": "docsify init ./docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "dependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}

@@ -7,7 +7,12 @@ import path from "node:path";
 const projectRoot = path.resolve(import.meta.dirname, "..");
 const srcRoot = path.join(projectRoot, "base-docs");
 
-const targets = ["sites/docusaurus/docs", "sites/vitepress/docs", "sites/starlight/src/content/docs"];
+const targets = [
+	"sites/docusaurus/docs",
+	"sites/vitepress/docs",
+	"sites/starlight/src/content/docs",
+	"sites/docsify/docs",
+];
 
 const specialContent = [
 	{
@@ -53,24 +58,24 @@ async function main() {
 	console.log();
 	log.info(`Syncing docs from ${chalk.cyan(path.basename(srcRoot))}`);
 	console.log();
-	
+
 	try {
 		await fs.access(srcRoot);
 	} catch {
 		log.error(`Source not found: ${srcRoot}`);
 		process.exit(1);
 	}
-	
+
 	const results = await Promise.all(targets.map((rel) => copyDocs(srcRoot, rel)));
-	
+
 	for (const { target, duration } of results) {
 		log.step(`${target} ${chalk.dim(`(${duration}ms)`)}`);
 	}
-	
+
 	console.log();
 	log.success(`Copied to ${chalk.bold(results.length)} targets`);
 	console.log();
-	
+
 	log.info(`Applying special content adjustments...`);
 	console.log();
 	await applySpecialContent();
