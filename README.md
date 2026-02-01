@@ -41,6 +41,8 @@ Requirements:
 ### Python Based
 
 - [MkDocs](https://www.mkdocs.org/)
+  - [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+- [Zensical](https://zensical.org/)
 - [Sphinx](https://www.sphinx-doc.org/)
 
 ### Ruby Based

@@ -14,6 +14,7 @@ const targets = [
 	"sites/docsify/docs",
 	"sites/mkdocs/docs",
 	"sites/mkdocs-material/docs",
+	"sites/zensical/docs",
 ];
 
 const specialContent = [

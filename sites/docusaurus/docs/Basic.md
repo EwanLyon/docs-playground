@@ -48,6 +48,9 @@ function example() {
 >
 > This is the second line of the blockquote.
 
+- [ ] Task list item 1
+- [x] Task list item 2 (completed)
+
 Horizontal Rule
 
 ---
