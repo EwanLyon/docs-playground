@@ -2,7 +2,13 @@
 
 This is a site to help me compare the differences between various documentation generators.
 
-All documentation generators must be FOSS and self-hostable to be included here.
+Requirements:
+
+- Self-hostable
+- Free for private repositories and teams
+- Active development and community
+- Uses Markdown as the primary content format
+- Simple to set up and use (a few commands or a single install executable)
 
 ## Generators Tested
 
@@ -12,6 +18,9 @@ All documentation generators must be FOSS and self-hostable to be included here.
 - [Starlight](https://starlight.astro.build/)
 - [VitePress](https://vitepress.vuejs.org/)
 - [Docsify](https://docsify.js.org/)
+- [Nextra](https://nextra.site/)
+- [Eleventy](https://www.11ty.dev/)
+- [Quartz](https://quartz.jzhao.xyz/)
 
 ### Python Based
 
@@ -29,9 +38,21 @@ All documentation generators must be FOSS and self-hostable to be included here.
 ### Disallowed
 
 - [GitBook](https://www.gitbook.com/)
-  - Not self-hostable in its current form.
+  - Not self-hostable.
 - [Read the Docs](https://readthedocs.org/)
   - Not self-hostable and not free for private repos.
+- [Mintlify](https://mintlify.com/)
+  - Not self-hostable and not free for teams.
+- [Fern](https://www.mintlify.com/)
+  - Not self-hostable and not free.
+- [Mint.sh](https://bump.sh/)
+  - Not self-hostable and not free.
+- [Wiki.js](https://js.wiki/)
+  - Doesn't use Markdown as primary content format.
+- [Obsidian Publish](https://obsidian.md/publish)
+  - Not self-hostable and not free.
+- [BookStack](https://www.bookstackapp.com/)
+  - Doesn't use Markdown as primary content format and complex setup.
 
 ### Not using
 
