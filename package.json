@@ -3,6 +3,7 @@
 		"sync-base": "zx ./scripts/sync-base.mjs",
 		"dev:docusaurus": "pnpm --filter docusaurus run start",
 		"dev:vitepress": "pnpm --filter vitepress run dev",
+		"dev:starlight": "pnpm --filter starlight run dev",
 		"postinstall": "npm run sync-base"
 	},
 	"devDependencies": {
