@@ -1,0 +1,7 @@
+{
+	"name": "mkdocs-material",
+	"scripts": {
+		"dev": "mkdocs serve",
+		"build": "mkdocs build"
+	}
+}

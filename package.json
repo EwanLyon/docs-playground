@@ -4,6 +4,11 @@
 		"dev:docusaurus": "pnpm --filter docusaurus run start",
 		"dev:vitepress": "pnpm --filter vitepress run dev",
 		"dev:starlight": "pnpm --filter starlight run dev",
+		"dev:docsify": "pnpm --filter docsify run dev",
+		"dev:mkdocs": "pnpm --filter mkdocs run dev",
+		"dev:mkdocs-material": "pnpm --filter mkdocs-material run dev",
+		"dev:jekyll": "pnpm --filter jekyll run dev",
+		"dev:zensical": "pnpm --filter zensical run dev",
 		"postinstall": "npm run sync-base"
 	},
 	"devDependencies": {

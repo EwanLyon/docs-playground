@@ -1,0 +1,7 @@
+{
+	"name": "zensical",
+	"scripts": {
+		"dev": "zensical dev",
+		"build": "zensical build"
+	}
+}

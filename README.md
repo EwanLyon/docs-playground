@@ -50,8 +50,6 @@ Requirements:
 
 ### Custom
 
-- [Hugo](https://gohugo.io/)
-
 ### Disallowed
 
 - [GitBook](https://www.gitbook.com/)
@@ -61,6 +59,9 @@ Requirements:
 - [Sphinx](https://www.sphinx-doc.org/)
   - Doesn't use Markdown as primary content format.
     - reStructuredText is close but not widely used enough. (I have been writing docs in Markdown for years now and this is the first time I've ever heard of RST.)
+- [Hugo](https://gohugo.io/)
+  - Annoying setup and configuration compared to other options.
+    - This could just be me but seeing [strict instructions about quickstart if you are a windows user](https://gohugo.io/getting-started/quick-start/) is a turn off.
 - [Mintlify](https://mintlify.com/)
   - Not self-hostable and not free for teams.
 - [Fern](https://www.mintlify.com/)
