@@ -16,6 +16,7 @@ const targets = [
 	"sites/mkdocs-material/docs",
 	"sites/zensical/docs",
 	"sites/jekyll/docs",
+	"sites/eleventy/docs",
 ];
 
 const specialContent = [
@@ -34,6 +35,14 @@ const specialContent = [
 	{
 		path: "sites/jekyll/docs/media.md",
 		prepend: `---\ntitle: Media\n---\n\n`,
+	},
+	{
+		path: "sites/eleventy/docs/basic.md",
+		prepend: `---\ntitle: Basic Markdown Formatting\nlayout: libdoc_page.liquid\neleventyNavigation:\n  key: Basic Docs\n---\n\n`,
+	},
+	{
+		path: "sites/eleventy/docs/media.md",
+		prepend: `---\ntitle: Media\nlayout: libdoc_page.liquid\neleventyNavigation:\n  key: Media\n---\n\n`,
 	},
 ];
 

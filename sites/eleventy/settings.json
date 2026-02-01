@@ -1,0 +1,20 @@
+{
+    "siteTitle": "Docs Playground",
+    "siteDescription": "Eleventy Libdoc version of Docs Playground",
+    "author": "Ewan Lyon",
+    "faviconUrl": "/assets/myfavicon.png",
+    "blogTitle": "Blog",
+    "blogDescription": "Here is the description of the blog part",
+    "productionUrl": "https://EwanLyon.github.io/docs-playground/eleventy/",
+    "customLinks": [
+        {
+            "url": "/feed.xml",
+            "text": "Atom feed"
+        },
+        {
+            "url": "https://github.com/EwanLyon/docs-playground",
+            "text": "GitHub"
+        }
+    ],
+    "editThisPageRootUrl": "https://github.com/EwanLyon/docs-playground/blob/main/sites/eleventy"
+}

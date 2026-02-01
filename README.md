@@ -35,7 +35,7 @@ Requirements:
 - [VitePress](https://vitepress.vuejs.org/)
 - [Docsify](https://docsify.js.org/)
 - [Nextra](https://nextra.site/)
-- [Eleventy](https://www.11ty.dev/)
+- [Eleventy](https://www.11ty.dev/) / [Libdoc theme](https://eleventy-libdoc.netlify.app/)
 - [Quartz](https://quartz.jzhao.xyz/)
 
 ### Python Based
