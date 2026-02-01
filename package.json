@@ -11,6 +11,7 @@
 		"dev:zensical": "pnpm --filter zensical run dev",
 		"dev:eleventy": "pnpm --filter eleventy run dev",
 		"dev:nextra": "pnpm --filter nextra run dev",
+		"dev:quartz": "pnpm --filter quartz run dev",
 		"postinstall": "npm run sync-base"
 	},
 	"devDependencies": {

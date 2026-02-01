@@ -18,6 +18,7 @@ const targets = [
 	"sites/jekyll/docs",
 	"sites/eleventy/docs",
 	"sites/nextra/src/content",
+	"sites/quartz/content",
 ];
 
 const specialContent = [
