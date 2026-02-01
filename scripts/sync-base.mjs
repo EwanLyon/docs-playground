@@ -17,6 +17,7 @@ const targets = [
 	"sites/zensical/docs",
 	"sites/jekyll/docs",
 	"sites/eleventy/docs",
+	"sites/nextra/src/content",
 ];
 
 const specialContent = [

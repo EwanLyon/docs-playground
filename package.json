@@ -9,6 +9,8 @@
 		"dev:mkdocs-material": "pnpm --filter mkdocs-material run dev",
 		"dev:jekyll": "pnpm --filter jekyll run dev",
 		"dev:zensical": "pnpm --filter zensical run dev",
+		"dev:eleventy": "pnpm --filter eleventy run dev",
+		"dev:nextra": "pnpm --filter nextra run dev",
 		"postinstall": "npm run sync-base"
 	},
 	"devDependencies": {
