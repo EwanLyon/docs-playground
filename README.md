@@ -46,7 +46,7 @@ Requirements:
 
 ### Ruby Based
 
-- [Jekyll](https://jekyllrb.com/)
+- [Jekyll](https://jekyllrb.com/) / [Just the Docs theme](https://just-the-docs.com/)
 
 ### Custom
 
